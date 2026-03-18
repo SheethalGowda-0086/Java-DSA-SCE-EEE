@@ -17,6 +17,5 @@ public class DifferenceDemo {
         System.out.println("Builder bfr: "+builder.hashCode());
         builder.append("DSA");
         System.out.println("Builder aftr: "+builder.hashCode());
-
     }
 }
